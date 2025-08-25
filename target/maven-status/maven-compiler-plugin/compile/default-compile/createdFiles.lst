@@ -1,0 +1,14 @@
+be\isl\books\entity\Publisher.class
+be\isl\books\Books_SE_CL.class
+be\isl\books\ui\ConnectionTest.class
+be\isl\books\util\TableDB.class
+be\isl\books\ui\test.class
+be\isl\books\business\IAuthorRepository.class
+be\isl\books\business\ICommentRepository.class
+be\isl\books\entity\Book.class
+be\isl\books\business\IBookRepository.class
+be\isl\books\entity\BookAuthor.class
+be\isl\books\util\ColumnDB.class
+be\isl\books\business\IPublisherRepository.class
+be\isl\books\entity\Comment.class
+be\isl\books\entity\Author.class
